@@ -8,7 +8,6 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
-import com.ayub.khosa.dummyjsonapplication.demoscreen.DemoScreen
 import com.ayub.khosa.dummyjsonapplication.productscreen.ProductScreen
 import com.ayub.khosa.dummyjsonapplication.ui.theme.DummyjsonApplicationTheme
 import dagger.hilt.android.AndroidEntryPoint

@@ -25,11 +25,6 @@ object NetworkModule {
 //    }
 
 
-
-
-
-
-
     @Provides
     fun getRetrofit(): Retrofit {
         val BASE_URL = "https://dummyjson.com/"
@@ -44,13 +39,15 @@ object NetworkModule {
             .client(client)
             .build()
     }
+
     @Provides
     fun provideRestApiService(retrofit: Retrofit): ApiService {
         return retrofit.create(ApiService::class.java)
     }
+
     @Provides
     @Singleton
     fun provideNetworkRepository(apiService: ApiService): ProductRepository =
-          ProductRepositoryImpl(apiService = apiService)
+        ProductRepositoryImpl(apiService = apiService)
 
 }
